@@ -1,0 +1,23 @@
+﻿Reference,Electrical_Compatibility,Topology_or_Function_Compatibility,Mechanical_Footprint_Compatibility,Pin_or_Pad_Compatibility,Lifecycle_Procurement_Compatibility,Final_Status,Reason
+Z1,UNRESOLVED,UNRESOLVED,EVIDENCE ONLY,VERIFIED FROM PCB,UNRESOLVED,CONFIRMATION REQUIRED,Unknown protection device; project value 5pF@1MHz is not a complete purchasable identity.
+Z2,UNRESOLVED,UNRESOLVED,EVIDENCE ONLY,VERIFIED FROM PCB,UNRESOLVED,CONFIRMATION REQUIRED,Unknown protection device; project value 5pF@1MHz is not a complete purchasable identity.
+RN1,UNRESOLVED,PASS,EVIDENCE ONLY,VERIFIED FROM PCB,UNRESOLVED,CONFIRMATION REQUIRED,Four-element isolated resistor network; do not use bussed/common-pin network.
+RN2,UNRESOLVED,PASS,EVIDENCE ONLY,VERIFIED FROM PCB,UNRESOLVED,CONFIRMATION REQUIRED,Four-element isolated resistor network; do not use bussed/common-pin network.
+RN3,UNRESOLVED,PASS,EVIDENCE ONLY,VERIFIED FROM PCB,UNRESOLVED,CONFIRMATION REQUIRED,Four-element isolated resistor network; do not use bussed/common-pin network.
+C9,UNRESOLVED,UNRESOLVED,EVIDENCE ONLY,VERIFIED FROM PCB,UNRESOLVED,CONFIRMATION REQUIRED,"Generic MLCC; dielectric, tolerance, voltage and exact MPN absent."
+C10,UNRESOLVED,UNRESOLVED,EVIDENCE ONLY,VERIFIED FROM PCB,UNRESOLVED,CONFIRMATION REQUIRED,"Generic MLCC; dielectric, tolerance, voltage and exact MPN absent."
+C11,UNRESOLVED,UNRESOLVED,EVIDENCE ONLY,VERIFIED FROM PCB,UNRESOLVED,CONFIRMATION REQUIRED,"Generic MLCC; dielectric, tolerance, voltage and exact MPN absent."
+C13,UNRESOLVED,UNRESOLVED,EVIDENCE ONLY,VERIFIED FROM PCB,UNRESOLVED,CONFIRMATION REQUIRED,"Generic MLCC; dielectric, tolerance, voltage and exact MPN absent."
+D3,UNRESOLVED,UNRESOLVED,EVIDENCE ONLY,VERIFIED FROM PCB,FAIL - OBSOLETE,DO NOT BUY,"Schematic value CD1206-S01575, D_1206_3216Metric footprint. Bourns official notice identifies this exact part as discontinued/obsolete; do not substitute."
+D5,UNRESOLVED,UNRESOLVED,EVIDENCE ONLY,VERIFIED FROM PCB,UNRESOLVED,CONFIRMATION REQUIRED,"Generic yellow LED; wavelength, Vf, current and exact MPN absent."
+D6,UNRESOLVED,UNRESOLVED,EVIDENCE ONLY,VERIFIED FROM PCB,UNRESOLVED,CONFIRMATION REQUIRED,"Generic yellow LED; wavelength, Vf, current and exact MPN absent."
+F2,UNRESOLVED,UNRESOLVED,EVIDENCE ONLY,VERIFIED FROM PCB,UNRESOLVED,CONFIRMATION REQUIRED,"Schematic value MF-MSMF050-2, description Fuse, 1812 hand-solder footprint. Bourns MF-MSMF family is a resettable PPTC fuse; exact suffix/rating must be matched to the official table."
+FB1,UNRESOLVED,UNRESOLVED,EVIDENCE ONLY,VERIFIED FROM PCB,UNRESOLVED,CONFIRMATION REQUIRED,"Ferrite bead, 1 kOhm@100MHz; rated current/DC resistance and MPN absent."
+J1,UNRESOLVED,UNRESOLVED,EVIDENCE ONLY,VERIFIED FROM PCB,UNRESOLVED,CONFIRMATION REQUIRED,"Schematic value M20-9980345, generic 2x03 connector description, PinHeader_2x03_P2.54mm_Vertical. PCB pad count/net mapping must match 6-pin straight male header."
+J2,UNRESOLVED,UNRESOLVED,EVIDENCE ONLY,VERIFIED FROM PCB,UNRESOLVED,CONFIRMATION REQUIRED,"Schematic value M20-9980245, generic 2x02 connector description, custom Harwin footprint. Exact custom footprint geometry and mating details require manual shop verification."
+J8,UNRESOLVED,UNRESOLVED,EVIDENCE ONLY,VERIFIED FROM PCB,UNRESOLVED,CONFIRMATION REQUIRED,Generic USB-C 16P top-mount receptacle; exact manufacturer drawing/MPN absent.
+JP2,UNRESOLVED,UNRESOLVED,EVIDENCE ONLY,VERIFIED FROM PCB,UNRESOLVED,DO NOT BUY,"Schematic excluded_from_bom yes, value SolderJumper_2_Open, two-pad 1.3mm pitch open jumper. It is not a normal component purchase in the schematic BOM."
+Y2,UNRESOLVED,UNRESOLVED,EVIDENCE ONLY,VERIFIED FROM PCB,UNRESOLVED,CONFIRMATION REQUIRED,"Schematic value LFXTAL003240BULK, Crystal_HC49-4H_Vertical, 2-pin. Distributor evidence identifies IQD 16MHz, 30pF load, +/-30ppm, HC-49-4H, 11.05x4.7x4.1mm; exact official manufacturer datasheet link is not stored in project."
+R3,UNRESOLVED,UNRESOLVED,EVIDENCE ONLY,VERIFIED FROM PCB,UNRESOLVED,CONFIRMATION REQUIRED,"Generic 0603 resistor; tolerance, power and MPN absent."
+R4,UNRESOLVED,UNRESOLVED,EVIDENCE ONLY,VERIFIED FROM PCB,UNRESOLVED,CONFIRMATION REQUIRED,"Generic 0603 resistor; tolerance, power and MPN absent."
+U3,PASS,PASS,EVIDENCE ONLY,VERIFIED FROM PCB,PASS - identity supported,APPROVED TO BUY,"Schematic value ATMEGA16U2-MU, Microchip IC, VQFN-32-1EP_5x5mm_P0.5mm_EP3.1x3.1mm footprint. Microchip documents ATmega16U2-MU as 32-pad QFN, 5x5mm, 2.7-5.5V."

@@ -1,0 +1,63 @@
+PCB statistics report
+=====================
+- Date: 12/16/2026 9:40:01 PM
+- Project: Arduino UNO
+- Board name: Arduino UNO
+
+Board
+-----
+- Width: 68.5800 mm
+- Height: 53.3400 mm
+- Area: 3610.443 mm²
+- Front copper area: 2792.989 mm²
+- Back copper area: 2633.898 mm²
+- Min track clearance: 0.1996 mm
+- Min track width: 0.2000 mm
+- Min drill diameter: 0.3000 mm
+- Board stackup thickness: 1.6000 mm
+
+- Front footprint area: 1727.386 mm²
+- Back footprint area: 306.793 mm²
+- Front component density: 47.84 %
+- Back component density: 8.50 %
+Pads
+----
+- Through hole: 85
+- SMD: 178
+- Connector: 0
+- NPTH: 2
+- Castellated: 0
+- Press-fit: 0
+
+Vias
+----
+- Through vias: 75
+- Blind vias: 0
+- Buried vias: 0
+- Micro vias: 0
+
+Components
+----------
+
+|              | Front Side | Back Side | Total |
+|--------------|------------|-----------|-------|
+|THT:          |         10 |         0 |    10 |
+|SMD:          |         44 |         0 |    44 |
+|Unspecified:  |          1 |         1 |     2 |
+|Total:        |         55 |         1 |    56 |
+
+Drill holes
+-----------
+
+| Count | Shape |    X Size |    Y Size | Plated | Via/Pad | Start Layer | Stop Layer |
+|-------|-------|-----------|-----------|--------|---------|-------------|------------|
+|    69 | Round | 0.6096 mm | 0.6096 mm |    PTH |     Via |        F.Cu |       B.Cu |
+|    44 | Round | 1.0000 mm | 1.0000 mm |    PTH |     Pad |        F.Cu |       B.Cu |
+|    30 | Round | 0.8000 mm | 0.8000 mm |    PTH |     Pad |        F.Cu |       B.Cu |
+|     6 | Round | 0.3000 mm | 0.3000 mm |    PTH |     Via |        F.Cu |       B.Cu |
+|     4 | Round | 0.9144 mm | 0.9144 mm |    PTH |     Pad |        F.Cu |       B.Cu |
+|     2 | Round | 0.6500 mm | 0.6500 mm |   NPTH |     Pad |        F.Cu |       B.Cu |
+|     2 |  Slot | 0.6000 mm | 1.7000 mm |    PTH |     Pad |        F.Cu |       B.Cu |
+|     2 |  Slot | 0.6000 mm | 1.4000 mm |    PTH |     Pad |        F.Cu |       B.Cu |
+|     2 |  Slot | 1.0000 mm | 3.0000 mm |    PTH |     Pad |        F.Cu |       B.Cu |
+|     1 |  Slot | 1.0000 mm | 3.5000 mm |    PTH |     Pad |        F.Cu |       B.Cu |

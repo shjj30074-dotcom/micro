@@ -1,0 +1,5 @@
+﻿Reference,Manufacturer,Exact_MPN,Datasheet_URL,Verified_Specification,Confidence,Checked_Date,Status
+U3,Microchip,ATMEGA16U2-MU,https://www.microchip.com/en-us/product/ATMEGA16U2,"32-pad QFN, 5x5 mm, 2.7-5.5 V, 32 pins",HIGH,2026-12-17,APPROVED
+F2,Bourns,MF-MSMF050-2,https://www.bourns.com/docs/product-datasheets/mf-msmf.pdf,Exact MPN specified; confirm suffix/package and 0.50 A hold-current variant,MEDIUM,2026-12-17,CONFIRM
+D3,Bourns,CD1206-S01575,https://www.bourns.com/docs/technical-documents/product-obsolescence-memos/Bourns_ESD1961_CD0603-S01575_CD1206-S01575_POM.pdf,"1206 switching diode; obsolete, not recommended for new designs",HIGH,2026-12-17,DO NOT BUY
+Y2,IQD,LFXTAL003240BULK,https://ie.rs-online.com/web/p/crystal-units/1463926,"16 MHz HC-49-4H, 2-pin, 30 pF load, +/-30 ppm, 11.05 x 4.7 x 4.1 mm",MEDIUM,2026-12-17,CONFIRM

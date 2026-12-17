@@ -1,0 +1,30 @@
+﻿Reference,PCB_Value,PCB_Package,Classification,Required_Action
+C1,47u,CAP_EEHZA1E470P,Real electronic component missing from schematic,Manual schematic/engineering confirmation before purchase
+C2,47u,CAP_EEHZA1E470P,Real electronic component missing from schematic,Manual schematic/engineering confirmation before purchase
+C3,100n,C_0603_1608Metric,Real electronic component missing from schematic,Manual schematic/engineering confirmation before purchase
+C4,100n,C_0603_1608Metric,Real electronic component missing from schematic,Manual schematic/engineering confirmation before purchase
+C5,1u,C_0603_1608Metric,Real electronic component missing from schematic,Manual schematic/engineering confirmation before purchase
+C6,100n,C_0603_1608Metric,Real electronic component missing from schematic,Manual schematic/engineering confirmation before purchase
+C7,100n,C_0603_1608Metric,Real electronic component missing from schematic,Manual schematic/engineering confirmation before purchase
+C8,100n,C_0603_1608Metric,Real electronic component missing from schematic,Manual schematic/engineering confirmation before purchase
+C12,100n,C_0603_1608Metric,Real electronic component missing from schematic,Manual schematic/engineering confirmation before purchase
+D1,CGRB307-G,D_SMB,Real electronic component missing from schematic,Manual schematic/engineering confirmation before purchase
+D2,CD1206-S01575,D_1206_3216Metric,Real electronic component missing from schematic,Manual schematic/engineering confirmation before purchase
+D4,YELLOW,LED_0805_2012Metric,Real electronic component missing from schematic,Manual schematic/engineering confirmation before purchase
+D7,GREEN,LED_0805_2012Metric,Real electronic component missing from schematic,Manual schematic/engineering confirmation before purchase
+FB2,10uH,L_0805_2012Metric,Real electronic component missing from schematic,Manual schematic/engineering confirmation before purchase
+J3,M20-9980345,PinHeader_2x03_P2.54mm_Vertical,Board connector or hardware,Manual schematic/engineering confirmation before purchase
+J4,PPTC101LFBN-RC,PinSocket_1x10_P2.54mm_Vertical,Board connector or hardware,Manual schematic/engineering confirmation before purchase
+J5,PPTC081LFBN-RC,PinSocket_1x08_P2.54mm_Vertical,Board connector or hardware,Manual schematic/engineering confirmation before purchase
+J6,PPTC061LFBN-RC,PinSocket_1x06_P2.54mm_Vertical,Board connector or hardware,Manual schematic/engineering confirmation before purchase
+J7,PPTC081LFBN-RC,PinSocket_1x08_P2.54mm_Vertical,Board connector or hardware,Manual schematic/engineering confirmation before purchase
+J9,PJ-102AH,BarrelJack_Kycon_KLDX-0202-xC_Horizontal,Board connector or hardware,Manual schematic/engineering confirmation before purchase
+Q1,FDN340P,SC-59,Real electronic component missing from schematic,Manual schematic/engineering confirmation before purchase
+R2,1M,R_0603_1608Metric,Real electronic component missing from schematic,Manual schematic/engineering confirmation before purchase
+RN4,1k,R_Array_Convex_4x0603,Real electronic component missing from schematic,Manual schematic/engineering confirmation before purchase
+S1,TS06-667-30-BK-100-G-SMT-TR,SW_TS06-667-30-BK-100-G-SMT-TR,Real electronic component missing from schematic,Manual schematic/engineering confirmation before purchase
+U1,NCP1117-5.0_SOT223,SOT-223-3_TabPin2,Real electronic component missing from schematic,Manual schematic/engineering confirmation before purchase
+U2,LP2985-3.3,SOT-23-5,Real electronic component missing from schematic,Manual schematic/engineering confirmation before purchase
+U4,ATMEGA328P-PU,DIP-28_W7.62mm_Socket,Real electronic component missing from schematic,Manual schematic/engineering confirmation before purchase
+U5,LMV358IDGKR,MSOP-8_3x3mm_P0.65mm,Real electronic component missing from schematic,Manual schematic/engineering confirmation before purchase
+Y1,CSTNE16M0V530000R0,Resonator_SMD_Murata_CSTxExxV-3Pin_3.0x1.1mm,Real electronic component missing from schematic,Manual schematic/engineering confirmation before purchase

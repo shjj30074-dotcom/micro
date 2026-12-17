@@ -1,0 +1,68 @@
+﻿Path,Type,Size_bytes,Modified
+C:\Users\Ahmed\Desktop\Final Microprocessor Project\01_Final_KiCad_Project\Arduino UNO.kicad_pcb,.kicad_pcb,898221,2026-12-15T17:04:02
+C:\Users\Ahmed\Desktop\Final Microprocessor Project\01_Final_KiCad_Project\Arduino UNO.kicad_prl,.kicad_prl,2238,2026-12-16T20:48:24
+C:\Users\Ahmed\Desktop\Final Microprocessor Project\01_Final_KiCad_Project\Arduino UNO.kicad_pro,.kicad_pro,15463,2026-12-16T20:48:25
+C:\Users\Ahmed\Desktop\Final Microprocessor Project\01_Final_KiCad_Project\Arduino UNO.kicad_sch,.kicad_sch,178739,2026-12-16T20:53:26
+C:\Users\Ahmed\Desktop\Final Microprocessor Project\01_Final_KiCad_Project\Arduino UNO.kicad_sym,.kicad_sym,35728,2026-12-16T20:48:10
+C:\Users\Ahmed\Desktop\Final Microprocessor Project\03_PCB_Manufacturing\Arduino_UNO_Gerber_Fabrication.zip,.zip,196737,2026-12-16T21:54:48
+C:\Users\Ahmed\Desktop\Final Microprocessor Project\04_Documentation\FABRICATION_NOTES.md,.md,592,2026-12-16T21:40:42
+C:\Users\Ahmed\Desktop\Final Microprocessor Project\04_Documentation\FINAL_DELIVERY_STATUS.md,.md,1417,2026-12-16T21:32:25
+C:\Users\Ahmed\Desktop\Final Microprocessor Project\04_Documentation\FINAL_PCB_AND_GERBER_REPORT.md,.md,2893,2026-12-16T21:40:42
+C:\Users\Ahmed\Desktop\Final Microprocessor Project\04_Documentation\README.md,.md,1874,2026-12-16T21:32:25
+C:\Users\Ahmed\Desktop\Final Microprocessor Project\06_Verification_Reports\FINAL_EXISTING_PCB_DRC.rpt,.rpt,19757,2026-12-16T21:39:40
+C:\Users\Ahmed\Desktop\Final Microprocessor Project\06_Verification_Reports\FINAL_EXISTING_PCB_STATS.rpt,.rpt,2187,2026-12-16T21:40:01
+C:\Users\Ahmed\Desktop\Final Microprocessor Project\06_Verification_Reports\GERBER_VALIDATION_REPORT.md,.md,3670,2026-12-16T21:55:16
+C:\Users\Ahmed\Desktop\Final Microprocessor Project\03_PCB_Manufacturing\Assembly\Arduino_UNO_assembly_drawing.pdf,.pdf,129588,2026-12-16T21:40:00
+C:\Users\Ahmed\Desktop\Final Microprocessor Project\03_PCB_Manufacturing\Assembly\Arduino_UNO_positions.csv,.csv,4288,2026-12-16T21:39:43
+C:\Users\Ahmed\Desktop\Final Microprocessor Project\03_PCB_Manufacturing\BOM\Arduino_UNO_BOM.csv,.csv,1396,2026-12-16T21:39:43
+C:\Users\Ahmed\Desktop\Final Microprocessor Project\03_PCB_Manufacturing\Drill\Arduino UNO-NPTH-drl_map.gbr,.gbr,25349,2026-12-16T21:39:42
+C:\Users\Ahmed\Desktop\Final Microprocessor Project\03_PCB_Manufacturing\Drill\Arduino UNO-NPTH.drl,.drl,379,2026-12-16T21:39:42
+C:\Users\Ahmed\Desktop\Final Microprocessor Project\03_PCB_Manufacturing\Drill\Arduino UNO-PTH-drl_map.gbr,.gbr,124141,2026-12-16T21:39:42
+C:\Users\Ahmed\Desktop\Final Microprocessor Project\03_PCB_Manufacturing\Drill\Arduino UNO-PTH.drl,.drl,3764,2026-12-16T21:39:42
+C:\Users\Ahmed\Desktop\Final Microprocessor Project\03_PCB_Manufacturing\Drill\Arduino_UNO_drill_report.txt,.txt,877,2026-12-16T21:39:42
+C:\Users\Ahmed\Desktop\Final Microprocessor Project\03_PCB_Manufacturing\Gerber\Arduino UNO-B_Cu.gbr,.gbr,185697,2026-12-16T21:39:41
+C:\Users\Ahmed\Desktop\Final Microprocessor Project\03_PCB_Manufacturing\Gerber\Arduino UNO-B_Mask.gbr,.gbr,3604,2026-12-16T21:39:41
+C:\Users\Ahmed\Desktop\Final Microprocessor Project\03_PCB_Manufacturing\Gerber\Arduino UNO-B_Paste.gbr,.gbr,468,2026-12-16T21:39:41
+C:\Users\Ahmed\Desktop\Final Microprocessor Project\03_PCB_Manufacturing\Gerber\Arduino UNO-B_Silkscreen.gbr,.gbr,34504,2026-12-16T21:39:41
+C:\Users\Ahmed\Desktop\Final Microprocessor Project\03_PCB_Manufacturing\Gerber\Arduino UNO-Edge_Cuts.gbr,.gbr,1971,2026-12-16T21:39:41
+C:\Users\Ahmed\Desktop\Final Microprocessor Project\03_PCB_Manufacturing\Gerber\Arduino UNO-F_Cu.gbr,.gbr,302380,2026-12-16T21:39:41
+C:\Users\Ahmed\Desktop\Final Microprocessor Project\03_PCB_Manufacturing\Gerber\Arduino UNO-F_Mask.gbr,.gbr,12777,2026-12-16T21:39:41
+C:\Users\Ahmed\Desktop\Final Microprocessor Project\03_PCB_Manufacturing\Gerber\Arduino UNO-F_Paste.gbr,.gbr,9664,2026-12-16T21:39:41
+C:\Users\Ahmed\Desktop\Final Microprocessor Project\03_PCB_Manufacturing\Gerber\Arduino UNO-F_Silkscreen.gbr,.gbr,161552,2026-12-16T21:39:41
+C:\Users\Ahmed\Desktop\Final Microprocessor Project\03_PCB_Manufacturing\Gerber\Arduino UNO-job.gbrjob,.gbrjob,2846,2026-12-16T21:39:41
+C:\Users\Ahmed\Desktop\Final Microprocessor Project\04_Documentation\Component_Purchasing\bom_data.json,.json,32958,2026-12-16T22:04:27
+C:\Users\Ahmed\Desktop\Final Microprocessor Project\04_Documentation\Component_Purchasing\BOM_FINAL.csv,.csv,8685,2026-12-16T22:04:27
+C:\Users\Ahmed\Desktop\Final Microprocessor Project\04_Documentation\Component_Purchasing\BOM_FINAL.xlsx,.xlsx,10535,2026-12-16T22:06:16
+C:\Users\Ahmed\Desktop\Final Microprocessor Project\04_Documentation\Component_Purchasing\BOM_FINAL.xlsx.inspect.ndjson,.ndjson,206623,2026-12-16T22:06:16
+C:\Users\Ahmed\Desktop\Final Microprocessor Project\04_Documentation\Component_Purchasing\BOM_FINAL_preview.png,.png,214973,2026-12-16T22:06:37
+C:\Users\Ahmed\Desktop\Final Microprocessor Project\04_Documentation\Component_Purchasing\BOM_UNRESOLVED_ITEMS.md,.md,6734,2026-12-16T22:04:27
+C:\Users\Ahmed\Desktop\Final Microprocessor Project\04_Documentation\Component_Purchasing\BOM_UNRESOLVED_preview.png,.png,70072,2026-12-16T22:06:38
+C:\Users\Ahmed\Desktop\Final Microprocessor Project\04_Documentation\Component_Purchasing\raw_bom.csv,.csv,2738,2026-12-16T21:57:32
+C:\Users\Ahmed\Desktop\Final Microprocessor Project\05_Backups\PCB_MANUFACTURING_PRECHANGE_20261216_213909_033\Arduino UNO.kicad_pcb,.kicad_pcb,898221,2026-12-15T17:04:02
+C:\Users\Ahmed\Desktop\Final Microprocessor Project\05_Backups\PCB_MANUFACTURING_PRECHANGE_20261216_213909_033\Arduino UNO.kicad_sch,.kicad_sch,178739,2026-12-16T20:53:26
+C:\Users\Ahmed\Desktop\Final Microprocessor Project\05_Backups\STAGE5_BACKUP_20261216_211332_574\Arduino UNO.kicad_pcb,.kicad_pcb,898221,2026-12-15T17:04:02
+C:\Users\Ahmed\Desktop\Final Microprocessor Project\05_Backups\STAGE5_BACKUP_20261216_211332_574\Arduino UNO.kicad_sch,.kicad_sch,178739,2026-12-16T20:53:26
+C:\Users\Ahmed\Desktop\Final Microprocessor Project\05_Backups\STAGE5_BACKUP_20261216_211332_574\Arduino UNO.kicad_sym,.kicad_sym,35728,2026-12-16T20:48:10
+C:\Users\Ahmed\Desktop\Final Microprocessor Project\05_Backups\STAGE6_BACKUP_20261216_211701_214\Arduino UNO.kicad_pcb,.kicad_pcb,898221,2026-12-15T17:04:02
+C:\Users\Ahmed\Desktop\Final Microprocessor Project\05_Backups\STAGE6_BACKUP_20261216_211701_214\Arduino UNO.kicad_prl,.kicad_prl,2238,2026-12-16T20:48:24
+C:\Users\Ahmed\Desktop\Final Microprocessor Project\05_Backups\STAGE6_BACKUP_20261216_211701_214\Arduino UNO.kicad_pro,.kicad_pro,15463,2026-12-16T20:48:25
+C:\Users\Ahmed\Desktop\Final Microprocessor Project\05_Backups\STAGE6_BACKUP_20261216_211701_214\Arduino UNO.kicad_sch,.kicad_sch,178739,2026-12-16T20:53:26
+C:\Users\Ahmed\Desktop\Final Microprocessor Project\05_Backups\STAGE6_BACKUP_20261216_211701_214\Arduino UNO.kicad_sym,.kicad_sym,35728,2026-12-16T20:48:10
+C:\Users\Ahmed\Desktop\Final Microprocessor Project\05_Backups\STAGE7_BACKUP_20261216_212240_554\Arduino UNO.kicad_pcb,.kicad_pcb,898221,2026-12-15T17:04:02
+C:\Users\Ahmed\Desktop\Final Microprocessor Project\05_Backups\STAGE7_BACKUP_20261216_212240_554\Arduino UNO.kicad_prl,.kicad_prl,2238,2026-12-16T20:48:24
+C:\Users\Ahmed\Desktop\Final Microprocessor Project\05_Backups\STAGE7_BACKUP_20261216_212240_554\Arduino UNO.kicad_pro,.kicad_pro,15463,2026-12-16T20:48:25
+C:\Users\Ahmed\Desktop\Final Microprocessor Project\05_Backups\STAGE7_BACKUP_20261216_212240_554\Arduino UNO.kicad_sch,.kicad_sch,178739,2026-12-16T20:53:26
+C:\Users\Ahmed\Desktop\Final Microprocessor Project\05_Backups\STAGE7_BACKUP_20261216_212240_554\Arduino UNO.kicad_sym,.kicad_sym,35728,2026-12-16T20:48:10
+C:\Users\Ahmed\Desktop\Final Microprocessor Project\06_Verification_Reports\FINAL_REVIEW_EVIDENCE\FINAL_REVIEW_DRC.rpt,.rpt,19039,2026-12-16T21:27:52
+C:\Users\Ahmed\Desktop\Final Microprocessor Project\06_Verification_Reports\FINAL_REVIEW_EVIDENCE\FINAL_REVIEW_ERC.rpt,.rpt,5629,2026-12-16T21:27:44
+C:\Users\Ahmed\Desktop\Final Microprocessor Project\06_Verification_Reports\FINAL_REVIEW_EVIDENCE\FINAL_REVIEW_NETLIST.net,.net,133360,2026-12-16T21:27:53
+C:\Users\Ahmed\Desktop\Final Microprocessor Project\06_Verification_Reports\STAGE5_EVIDENCE\STAGE5_BASELINE_DRC.rpt,.rpt,19027,2026-12-16T21:13:50
+C:\Users\Ahmed\Desktop\Final Microprocessor Project\06_Verification_Reports\STAGE5_EVIDENCE\STAGE5_BASELINE_ERC.rpt,.rpt,5629,2026-12-16T21:13:41
+C:\Users\Ahmed\Desktop\Final Microprocessor Project\06_Verification_Reports\STAGE5_EVIDENCE\STAGE5_BASELINE_NETLIST.net,.net,133360,2026-12-16T21:13:43
+C:\Users\Ahmed\Desktop\Final Microprocessor Project\06_Verification_Reports\STAGE5_EVIDENCE\STAGE5_PRECHANGE_ERC_REPORT.rpt,.rpt,5629,2026-12-16T21:13:09
+C:\Users\Ahmed\Desktop\Final Microprocessor Project\06_Verification_Reports\STAGE6_EVIDENCE\STAGE6_PRECHANGE_DRC.rpt,.rpt,19039,2026-12-16T21:17:41
+C:\Users\Ahmed\Desktop\Final Microprocessor Project\06_Verification_Reports\STAGE6_EVIDENCE\STAGE6_PRECHANGE_ERC.rpt,.rpt,5629,2026-12-16T21:17:23
+C:\Users\Ahmed\Desktop\Final Microprocessor Project\06_Verification_Reports\STAGE6_EVIDENCE\STAGE6_PRECHANGE_NETLIST.net,.net,133360,2026-12-16T21:17:13
+C:\Users\Ahmed\Desktop\Final Microprocessor Project\06_Verification_Reports\STAGE7_EVIDENCE\STAGE7_PRECHANGE_DRC.rpt,.rpt,19039,2026-12-16T21:22:58
+C:\Users\Ahmed\Desktop\Final Microprocessor Project\06_Verification_Reports\STAGE7_EVIDENCE\STAGE7_PRECHANGE_ERC.rpt,.rpt,5629,2026-12-16T21:22:50
+C:\Users\Ahmed\Desktop\Final Microprocessor Project\06_Verification_Reports\STAGE7_EVIDENCE\STAGE7_PRECHANGE_NETLIST.net,.net,133360,2026-12-16T21:22:40

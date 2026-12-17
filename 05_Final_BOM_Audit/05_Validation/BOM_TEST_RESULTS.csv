@@ -1,0 +1,8 @@
+﻿Test,Result,Evidence
+Source integrity,PASS,SOURCE_HASHES_BEFORE.txt and SOURCE_HASHES_AFTER.txt
+Schematic/PCB accounting,PASS,55 union references listed in reconciliation
+DNP reporting,PASS,DNP_AND_EXCLUDED_COMPONENTS.csv
+No unresolved approved,PASS,BOM_FINAL_VERIFIED.csv
+Quantity calculation,PASS,Mandatory_Qty and Purchase_Qty columns
+Arabic guide coverage,PASS,25 fitted schematic rows included
+PDF content validation,PASS,"PDF is non-empty, 2 pages, extracted text present; pixel renderer unavailable"

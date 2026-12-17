@@ -1,0 +1,31 @@
+﻿Reference,Value,Reason
+R1,1M,DNP in schematic; not included in mandatory purchase quantity
+C1,47u,PCB-only reference; not present in authoritative schematic
+C2,47u,PCB-only reference; not present in authoritative schematic
+C3,100n,PCB-only reference; not present in authoritative schematic
+C4,100n,PCB-only reference; not present in authoritative schematic
+C5,1u,PCB-only reference; not present in authoritative schematic
+C6,100n,PCB-only reference; not present in authoritative schematic
+C7,100n,PCB-only reference; not present in authoritative schematic
+C8,100n,PCB-only reference; not present in authoritative schematic
+C12,100n,PCB-only reference; not present in authoritative schematic
+D1,CGRB307-G,PCB-only reference; not present in authoritative schematic
+D2,CD1206-S01575,PCB-only reference; not present in authoritative schematic
+D4,YELLOW,PCB-only reference; not present in authoritative schematic
+D7,GREEN,PCB-only reference; not present in authoritative schematic
+FB2,10uH,PCB-only reference; not present in authoritative schematic
+J3,M20-9980345,PCB-only reference; not present in authoritative schematic
+J4,PPTC101LFBN-RC,PCB-only reference; not present in authoritative schematic
+J5,PPTC081LFBN-RC,PCB-only reference; not present in authoritative schematic
+J6,PPTC061LFBN-RC,PCB-only reference; not present in authoritative schematic
+J7,PPTC081LFBN-RC,PCB-only reference; not present in authoritative schematic
+J9,PJ-102AH,PCB-only reference; not present in authoritative schematic
+Q1,FDN340P,PCB-only reference; not present in authoritative schematic
+R2,1M,PCB-only reference; not present in authoritative schematic
+RN4,1k,PCB-only reference; not present in authoritative schematic
+S1,TS06-667-30-BK-100-G-SMT-TR,PCB-only reference; not present in authoritative schematic
+U1,NCP1117-5.0_SOT223,PCB-only reference; not present in authoritative schematic
+U2,LP2985-3.3,PCB-only reference; not present in authoritative schematic
+U4,ATMEGA328P-PU,PCB-only reference; not present in authoritative schematic
+U5,LMV358IDGKR,PCB-only reference; not present in authoritative schematic
+Y1,CSTNE16M0V530000R0,PCB-only reference; not present in authoritative schematic

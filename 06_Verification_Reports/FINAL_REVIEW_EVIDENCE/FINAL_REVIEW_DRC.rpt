@@ -1,0 +1,351 @@
+** Drc report for Arduino UNO.kicad_pcb **
+** Created on 2026-12-16T21:27:52 **
+** Report includes: Errors, Warnings, Exclusions **
+
+** Found 94 DRC violations **
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(135.5741 mm, 105.5116 mm): Footprint Y2
+    @(130.2131 mm, 102.0826 mm): Footprint C11
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(135.5741 mm, 105.5116 mm): Footprint Y2
+    @(136.4361 mm, 102.0826 mm): Footprint C13
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(135.5741 mm, 105.5116 mm): Footprint Y2
+    @(133.2611 mm, 102.0826 mm): Footprint R1
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(155.8671 mm, 80.8736 mm): Footprint J4
+    @(135.0391 mm, 84.1756 mm): Footprint J1
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(177.0761 mm, 111.4806 mm): Footprint U4
+    @(168.0511 mm, 114.9326 mm): Footprint FID2
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(177.0761 mm, 111.4806 mm): Footprint U4
+    @(139.7381 mm, 122.5296 mm): Footprint C2
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(120.5611 mm, 82.2706 mm): Footprint S1
+    @(120.5611 mm, 81.7626 mm): Footprint FID1
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(135.0390 mm, 91.7960 mm): Footprint J2
+    @(135.0391 mm, 84.1756 mm): Footprint J1
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(117.9411 mm, 128.2636 mm): Footprint FID3
+    @(126.1200 mm, 123.3600 mm): Footprint J9
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(127.2921 mm, 85.4456 mm): Footprint D3
+    @(135.0391 mm, 84.1756 mm): Footprint J1
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(145.6190 mm, 92.9894 mm): Via [Net-(D5-A)] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(145.8322 mm, 95.9802 mm): Via [Net-(D6-A)] on F.Cu - B.Cu
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(114.2111 mm, 130.6736 mm): Segment on Edge.Cuts
+    @(112.1000 mm, 127.9800 mm): Segment of J9 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(114.2111 mm, 130.6736 mm): Segment on Edge.Cuts
+    @(126.8400 mm, 118.7400 mm): Segment of J9 on F.Silkscreen
+[lib_footprint_mismatch]: Footprint 'Crystal_HC49-4H_Vertical' does not match copy in library 'Crystal'
+    Local override; warning
+    @(135.5741 mm, 105.5116 mm): Footprint Y2
+[lib_footprint_mismatch]: Footprint 'VQFN-32-1EP_5x5mm_P0.5mm_EP3.1x3.1mm' does not match copy in library 'Package_DFN_QFN'
+    Local override; warning
+    @(134.1501 mm, 97.0026 mm): Footprint U3
+[lib_footprint_mismatch]: Footprint 'C_0603_1608Metric' does not match copy in library 'Capacitor_SMD'
+    Local override; warning
+    @(142.1511 mm, 100.1776 mm): Footprint C9
+[lib_footprint_mismatch]: Footprint 'PinSocket_1x10_P2.54mm_Vertical' does not match copy in library 'Connector_PinSocket_2.54mm'
+    Local override; warning
+    @(155.8671 mm, 80.8736 mm): Footprint J4
+[lib_footprint_mismatch]: Footprint 'D_1206_3216Metric' does not match copy in library 'Diode_SMD'
+    Local override; warning
+    @(173.6471 mm, 103.7336 mm): Footprint D2
+[lib_footprint_mismatch]: Footprint 'C_0603_1608Metric' does not match copy in library 'Capacitor_SMD'
+    Local override; warning
+    @(130.2131 mm, 102.0826 mm): Footprint C11
+[lib_footprint_mismatch]: Footprint 'C_0603_1608Metric' does not match copy in library 'Capacitor_SMD'
+    Local override; warning
+    @(132.6261 mm, 116.3066 mm): Footprint C3
+[lib_footprint_mismatch]: Footprint 'L_0805_2012Metric' does not match copy in library 'Inductor_SMD'
+    Local override; warning
+    @(121.8311 mm, 86.9950 mm): Footprint FB1
+[lib_footprint_mismatch]: Footprint 'C_0603_1608Metric' does not match copy in library 'Capacitor_SMD'
+    Local override; warning
+    @(126.2761 mm, 101.8286 mm): Footprint C4
+[lib_footprint_mismatch]: Footprint 'DIP-28_W7.62mm_Socket' does not match copy in library 'Package_DIP'
+    Local override; warning
+    @(177.0761 mm, 111.4806 mm): Footprint U4
+[lib_footprint_mismatch]: Footprint 'LED_0805_2012Metric' does not match copy in library 'LED_SMD'
+    Local override; warning
+    @(142.1511 mm, 89.4080 mm): Footprint D4
+[lib_footprint_mismatch]: Footprint 'C_0603_1608Metric' does not match copy in library 'Capacitor_SMD'
+    Local override; warning
+    @(142.1511 mm, 87.2236 mm): Footprint C6
+[lib_footprint_mismatch]: Footprint 'C_0603_1608Metric' does not match copy in library 'Capacitor_SMD'
+    Local override; warning
+    @(158.5341 mm, 121.4120 mm): Footprint C12
+[lib_footprint_mismatch]: Footprint 'C_0603_1608Metric' does not match copy in library 'Capacitor_SMD'
+    Local override; warning
+    @(142.1511 mm, 101.8286 mm): Footprint C7
+[lib_footprint_mismatch]: Footprint 'USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal' does not match copy in library 'Connector_USB'
+    Local override; warning
+    @(117.8500 mm, 93.5736 mm): Footprint J8
+[lib_footprint_mismatch]: Footprint 'SOT-23-5' does not match copy in library 'Package_TO_SOT_SMD'
+    Local override; warning
+    @(136.1821 mm, 116.4336 mm): Footprint U2
+[lib_footprint_mismatch]: Footprint 'C_0603_1608Metric' does not match copy in library 'Capacitor_SMD'
+    Local override; warning
+    @(126.9111 mm, 89.7636 mm): Footprint C10
+[lib_footprint_mismatch]: Footprint 'C_0603_1608Metric' does not match copy in library 'Capacitor_SMD'
+    Local override; warning
+    @(136.4361 mm, 102.0826 mm): Footprint C13
+[lib_footprint_mismatch]: Footprint 'PinSocket_1x06_P2.54mm_Vertical' does not match copy in library 'Connector_PinSocket_2.54mm'
+    Local override; warning
+    @(165.0110 mm, 129.1336 mm): Footprint J6
+[lib_footprint_mismatch]: Footprint 'MSOP-8_3x3mm_P0.65mm' does not match copy in library 'Package_SO'
+    Local override; warning
+    @(133.2611 mm, 111.3536 mm): Footprint U5
+[lib_footprint_mismatch]: Footprint 'SolderJumper-2_P1.3mm_Open_Pad1.0x1.5mm' does not match copy in library 'Jumper'
+    Local override; warning
+    @(142.1511 mm, 104.3686 mm): Footprint JP1
+[lib_footprint_mismatch]: Footprint 'Fiducial_1mm_Mask3mm' does not match copy in library 'Fiducial'
+    Local override; warning
+    @(120.5611 mm, 81.7626 mm): Footprint FID1
+[lib_footprint_mismatch]: Footprint 'PinSocket_1x08_P2.54mm_Vertical' does not match copy in library 'Connector_PinSocket_2.54mm'
+    Local override; warning
+    @(142.1511 mm, 129.1336 mm): Footprint J7
+[lib_footprint_mismatch]: Footprint 'R_0603_1608Metric' does not match copy in library 'Resistor_SMD'
+    Local override; warning
+    @(126.9111 mm, 92.0336 mm): Footprint Z1
+[lib_footprint_mismatch]: Footprint 'R_0603_1608Metric' does not match copy in library 'Resistor_SMD'
+    Local override; warning
+    @(123.6980 mm, 91.4908 mm): Footprint R3
+[lib_footprint_mismatch]: Footprint 'R_0603_1608Metric' does not match copy in library 'Resistor_SMD'
+    Local override; warning
+    @(123.6980 mm, 96.1136 mm): Footprint R4
+[lib_footprint_mismatch]: Footprint 'R_0603_1608Metric' does not match copy in library 'Resistor_SMD'
+    Local override; warning
+    @(155.4861 mm, 108.9406 mm): Footprint R2
+[lib_footprint_mismatch]: Footprint 'Fiducial_1mm_Mask3mm' does not match copy in library 'Fiducial'
+    Local override; warning
+    @(117.9411 mm, 128.2636 mm): Footprint FID3
+[lib_footprint_mismatch]: Footprint 'LED_0805_2012Metric' does not match copy in library 'LED_SMD'
+    Local override; warning
+    @(142.1384 mm, 95.1484 mm): Footprint D5
+[lib_footprint_mismatch]: Footprint 'L_0805_2012Metric' does not match copy in library 'Inductor_SMD'
+    Local override; warning
+    @(153.3271 mm, 123.5456 mm): Footprint FB2
+[lib_footprint_mismatch]: Footprint 'Fuse_1812_4532Metric_Pad1.30x3.40mm_HandSolder' does not match copy in library 'Fuse'
+    Local override; warning
+    @(118.2116 mm, 105.1306 mm): Footprint F2
+[lib_footprint_mismatch]: Footprint 'PinSocket_1x08_P2.54mm_Vertical' does not match copy in library 'Connector_PinSocket_2.54mm'
+    Local override; warning
+    @(177.7111 mm, 80.8736 mm): Footprint J5
+[lib_footprint_mismatch]: Footprint 'C_0603_1608Metric' does not match copy in library 'Capacitor_SMD'
+    Local override; warning
+    @(139.7381 mm, 116.3066 mm): Footprint C5
+[lib_footprint_mismatch]: Footprint 'Fiducial_1mm_Mask3mm' does not match copy in library 'Fiducial'
+    Local override; warning
+    @(168.0511 mm, 114.9326 mm): Footprint FID2
+[lib_footprint_mismatch]: Footprint 'R_0603_1608Metric' does not match copy in library 'Resistor_SMD'
+    Local override; warning
+    @(126.9111 mm, 98.0186 mm): Footprint Z2
+[lib_footprint_mismatch]: Footprint 'R_0603_1608Metric' does not match copy in library 'Resistor_SMD'
+    Local override; warning
+    @(133.2611 mm, 102.0826 mm): Footprint R1
+[lib_footprint_mismatch]: Footprint 'D_1206_3216Metric' does not match copy in library 'Diode_SMD'
+    Local override; warning
+    @(127.2921 mm, 85.4456 mm): Footprint D3
+[lib_footprint_mismatch]: Footprint 'LED_0805_2012Metric' does not match copy in library 'LED_SMD'
+    Local override; warning
+    @(172.6184 mm, 95.0468 mm): Footprint D7
+[lib_footprint_mismatch]: Footprint 'PinHeader_2x03_P2.54mm_Vertical' does not match copy in library 'Connector_PinHeader_2.54mm'
+    Local override; warning
+    @(135.0391 mm, 84.1756 mm): Footprint J1
+[lib_footprint_mismatch]: Footprint 'C_0603_1608Metric' does not match copy in library 'Capacitor_SMD'
+    Local override; warning
+    @(159.9311 mm, 108.8136 mm): Footprint C8
+[lib_footprint_mismatch]: Footprint 'PinHeader_2x03_P2.54mm_Vertical' does not match copy in library 'Connector_PinHeader_2.54mm'
+    Local override; warning
+    @(177.8381 mm, 101.1936 mm): Footprint J3
+[lib_footprint_mismatch]: Footprint 'LED_0805_2012Metric' does not match copy in library 'LED_SMD'
+    Local override; warning
+    @(142.1511 mm, 97.3836 mm): Footprint D6
+[lib_footprint_mismatch]: Footprint 'SolderJumper-2_P1.3mm_Open_Pad1.0x1.5mm' does not match copy in library 'Jumper'
+    Local override; warning
+    @(125.6411 mm, 91.0336 mm): Footprint JP2
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(142.3800 mm, 88.1800 mm): Segment on F.Silkscreen
+    @(144.3500 mm, 88.0900 mm): PCB text 'DIGITAL - PWM~' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(143.6624 mm, 86.4870 mm): Segment on F.Silkscreen
+    @(144.3500 mm, 88.0900 mm): PCB text 'DIGITAL - PWM~' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(142.3800 mm, 87.8840 mm): Rectangle on F.Silkscreen
+    @(144.3500 mm, 88.0900 mm): PCB text 'DIGITAL - PWM~' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(143.6624 mm, 86.5124 mm): Rectangle on F.Silkscreen
+    @(144.3500 mm, 88.0900 mm): PCB text 'DIGITAL - PWM~' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(146.3040 mm, 101.6508 mm): Rectangle on F.Silkscreen
+    @(147.2000 mm, 104.0000 mm): PCB text 'UNO' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(152.8572 mm, 101.6508 mm): Rectangle on F.Silkscreen
+    @(147.2000 mm, 104.0000 mm): PCB text 'UNO' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(146.3040 mm, 104.0892 mm): Rectangle on F.Silkscreen
+    @(147.2000 mm, 104.0000 mm): PCB text 'UNO' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(146.3040 mm, 101.1000 mm): Rectangle on F.Silkscreen
+    @(147.2000 mm, 104.0000 mm): PCB text 'UNO' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(139.4714 mm, 78.4860 mm): Rectangle on F.Silkscreen
+    @(154.5971 mm, 79.5436 mm): Segment of J4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(154.5971 mm, 82.2036 mm): Segment of J4 on F.Silkscreen
+    @(139.4714 mm, 82.2612 mm): Rectangle on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(141.3000 mm, 86.1314 mm): PCB text 'GND' on F.Silkscreen
+    @(139.4714 mm, 82.9136 mm): Rectangle on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(141.3000 mm, 86.1314 mm): PCB text 'GND' on F.Silkscreen
+    @(141.3764 mm, 82.9136 mm): Rectangle on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(141.3000 mm, 86.1314 mm): PCB text 'GND' on F.Silkscreen
+    @(139.4714 mm, 86.0044 mm): Rectangle on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(143.4211 mm, 127.8036 mm): Segment of J7 on F.Silkscreen
+    @(154.5020 mm, 126.7960 mm): Rectangle on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(154.5020 mm, 126.7960 mm): Rectangle on F.Silkscreen
+    @(154.3770 mm, 126.7460 mm): PCB text 'GND' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(154.5020 mm, 125.1204 mm): Rectangle on F.Silkscreen
+    @(154.3770 mm, 126.7460 mm): PCB text 'GND' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(143.4211 mm, 127.8036 mm): Segment of J7 on F.Silkscreen
+    @(157.5520 mm, 125.1204 mm): Rectangle on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(157.5520 mm, 125.1204 mm): Rectangle on F.Silkscreen
+    @(154.3770 mm, 126.7460 mm): PCB text 'GND' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(163.5690 mm, 122.4280 mm): Segment on F.Silkscreen
+    @(163.5050 mm, 123.9000 mm): PCB text 'ANALOG IN' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(142.6661 mm, 120.4306 mm): Segment of U4 on F.Silkscreen
+    @(143.0381 mm, 120.6596 mm): Segment of C2 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(143.4211 mm, 127.8036 mm): Segment of J7 on F.Silkscreen
+    @(153.6486 mm, 125.1204 mm): Rectangle on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(153.6486 mm, 130.5217 mm): Rectangle on F.Silkscreen
+    @(143.4211 mm, 130.4636 mm): Segment of J7 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(153.6486 mm, 125.1204 mm): Rectangle on F.Silkscreen
+    @(154.3770 mm, 126.7460 mm): PCB text 'GND' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(148.4360 mm, 122.4280 mm): Segment on F.Silkscreen
+    @(155.3300 mm, 123.9000 mm): PCB text 'POWER' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(141.3000 mm, 86.1314 mm): PCB text 'GND' on F.Silkscreen
+    @(139.4714 mm, 82.2612 mm): Rectangle on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(131.3814 mm, 88.1380 mm): Segment of J2 on F.Silkscreen
+    @(136.3691 mm, 88.0456 mm): Segment of J1 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(136.1566 mm, 88.1380 mm): Segment of J2 on F.Silkscreen
+    @(136.3691 mm, 88.0456 mm): Segment of J1 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(136.1566 mm, 92.9140 mm): Segment of J2 on F.Silkscreen
+    @(136.3691 mm, 88.0456 mm): Segment of J1 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(142.6661 mm, 110.1506 mm): Segment of U4 on F.Silkscreen
+    @(143.0381 mm, 120.6596 mm): Segment of C2 on F.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(112.1000 mm, 127.9800 mm): Segment of J9 on F.Silkscreen
+    @(117.9411 mm, 128.2636 mm): Pad [<no net>] of FID3 on F.Cu
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(171.7548 mm, 101.6440 mm): Rectangle on B.Silkscreen
+    @(172.2120 mm, 105.7656 mm): PCB text 'UNO' on B.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(162.3136 mm, 101.6440 mm): Rectangle on B.Silkscreen
+    @(172.2120 mm, 105.7656 mm): PCB text 'UNO' on B.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(172.2120 mm, 105.7656 mm): PCB text 'UNO' on B.Silkscreen
+    @(164.5412 mm, 101.6440 mm): Rectangle on B.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(172.2120 mm, 105.7656 mm): PCB text 'UNO' on B.Silkscreen
+    @(164.5412 mm, 105.8672 mm): Rectangle on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(139.4714 mm, 78.4860 mm): Rectangle on B.Silkscreen
+    @(140.6271 mm, 80.8736 mm): PTH pad 7 [GND] of J4
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(153.7716 mm, 128.0223 mm): Rectangle on B.Silkscreen
+    @(154.8511 mm, 129.1336 mm): PTH pad 6 [GND] of J7
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(153.7716 mm, 128.0223 mm): Rectangle on B.Silkscreen
+    @(157.3911 mm, 129.1336 mm): PTH pad 7 [GND] of J7
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - PTH inside courtyard
+    - NPTH inside courtyard
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **

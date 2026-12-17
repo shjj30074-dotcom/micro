@@ -1,0 +1,4 @@
+﻿Reference,Value,Package,Classification,Purchase_Quantity,Notes
+FID1,Fiducial,Fiducial_1mm_Mask3mm,Fiducial manufacturing alignment mark,0,Exclude from electronic BOM and purchasing quantity
+FID2,Fiducial,Fiducial_1mm_Mask3mm,Fiducial manufacturing alignment mark,0,Exclude from electronic BOM and purchasing quantity
+FID3,Fiducial,Fiducial_1mm_Mask3mm,Fiducial manufacturing alignment mark,0,Exclude from electronic BOM and purchasing quantity

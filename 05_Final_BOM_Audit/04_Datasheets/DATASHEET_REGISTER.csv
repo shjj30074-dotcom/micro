@@ -1,0 +1,5 @@
+﻿Reference,MPN,Manufacturer,URL,Checked_Date,Confidence,Notes
+U3,ATMEGA16U2-MU,Microchip,https://www.microchip.com/en-us/product/ATMEGA16U2,2026-12-17,HIGH,Exact MPN and 32-pad VQFN/QFN package are specified; 2.7-5.5 V operating range is manufacturer-documented.
+F2,MF-MSMF050-2,Bourns,https://www.bourns.com/docs/product-datasheets/mf-msmf.pdf,2026-12-17,MEDIUM,Exact MPN is specified in the project. Confirm suffix/package drawing against the installed 1812 footprint before purchase.
+D3,CD1206-S01575,Bourns,https://www.bourns.com/docs/technical-documents/obsolete-parts/cd1206_s01575_obsolete.pdf,2026-12-17,HIGH,"Exact MPN is specified, but Bourns marks it obsolete. Do not substitute without engineering approval."
+Y2,LFXTAL003240BULK,IQD / source value,https://www.iqdfrequencyproducts.com/,2026-12-17,LOW,"Exact value is present, but the current project does not include a manufacturer datasheet URL or full electrical selection record."

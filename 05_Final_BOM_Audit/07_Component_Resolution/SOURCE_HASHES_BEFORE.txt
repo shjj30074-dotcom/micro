@@ -1,0 +1,2 @@
+80681D6F76A21615E1AA931520298960E6367207DF8C15772B9A0155C29D2982 C:\Users\Ahmed\Desktop\Final Microprocessor Project\01_Final_KiCad_Project\Arduino UNO.kicad_sch
+1B078B77026F4E8FD5DE7CC6C7B6FFF3DAF454014E5E0873B7A6D0CDD77958F9 C:\Users\Ahmed\Desktop\Final Microprocessor Project\01_Final_KiCad_Project\Arduino UNO.kicad_pcb

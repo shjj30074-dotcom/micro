@@ -1,0 +1,57 @@
+﻿Reference,In_Schematic,In_PCB,Schematic_Value,PCB_Value,Schematic_Footprint,PCB_Package,DNP,Mechanical,Classification
+C1,NO,YES,,47u,,CAP_EEHZA1E470P,NO,NO,PCB-only: real electronic item requires confirmation
+C2,NO,YES,,47u,,CAP_EEHZA1E470P,NO,NO,PCB-only: real electronic item requires confirmation
+C3,NO,YES,,100n,,C_0603_1608Metric,NO,NO,PCB-only: real electronic item requires confirmation
+C4,NO,YES,,100n,,C_0603_1608Metric,NO,NO,PCB-only: real electronic item requires confirmation
+C5,NO,YES,,1u,,C_0603_1608Metric,NO,NO,PCB-only: real electronic item requires confirmation
+C6,NO,YES,,100n,,C_0603_1608Metric,NO,NO,PCB-only: real electronic item requires confirmation
+C7,NO,YES,,100n,,C_0603_1608Metric,NO,NO,PCB-only: real electronic item requires confirmation
+C8,NO,YES,,100n,,C_0603_1608Metric,NO,NO,PCB-only: real electronic item requires confirmation
+C9,YES,YES,100n,100n,Capacitor_SMD:C_0603_1608Metric,C_0603_1608Metric,NO,NO,Matched
+C10,YES,YES,1u,1u,Capacitor_SMD:C_0603_1608Metric,C_0603_1608Metric,NO,NO,Matched
+C11,YES,YES,22p,22p,Capacitor_SMD:C_0603_1608Metric,C_0603_1608Metric,NO,NO,Matched
+C12,NO,YES,,100n,,C_0603_1608Metric,NO,NO,PCB-only: real electronic item requires confirmation
+C13,YES,YES,22p,22p,Capacitor_SMD:C_0603_1608Metric,C_0603_1608Metric,NO,NO,Matched
+D1,NO,YES,,CGRB307-G,,D_SMB,NO,NO,PCB-only: real electronic item requires confirmation
+D2,NO,YES,,CD1206-S01575,,D_1206_3216Metric,NO,NO,PCB-only: real electronic item requires confirmation
+D3,YES,YES,CD1206-S01575,CD1206-S01575,Diode_SMD:D_1206_3216Metric,D_1206_3216Metric,NO,NO,Matched
+D4,NO,YES,,YELLOW,,LED_0805_2012Metric,NO,NO,PCB-only: real electronic item requires confirmation
+D5,YES,YES,YELLOW,YELLOW,LED_SMD:LED_0805_2012Metric,LED_0805_2012Metric,NO,NO,Matched
+D6,YES,YES,YELLOW,YELLOW,LED_SMD:LED_0805_2012Metric,LED_0805_2012Metric,NO,NO,Matched
+D7,NO,YES,,GREEN,,LED_0805_2012Metric,NO,NO,PCB-only: real electronic item requires confirmation
+F2,YES,YES,MF-MSMF050-2,MF-MSMF050-2,Fuse:Fuse_1812_4532Metric_Pad1.30x3.40mm_HandSolder,Fuse_1812_4532Metric_Pad1.30x3.40mm_HandSolder,NO,NO,Matched
+FB1,YES,YES,1kΩ@100MHz,1kΩ@100MHz,Inductor_SMD:L_0805_2012Metric,L_0805_2012Metric,NO,NO,Matched
+FB2,NO,YES,,10uH,,L_0805_2012Metric,NO,NO,PCB-only: real electronic item requires confirmation
+FID1,YES,YES,Fiducial,Fiducial,Fiducial:Fiducial_1mm_Mask3mm,Fiducial_1mm_Mask3mm,NO,YES,Fiducial
+FID2,YES,YES,Fiducial,Fiducial,Fiducial:Fiducial_1mm_Mask3mm,Fiducial_1mm_Mask3mm,NO,YES,Fiducial
+FID3,YES,YES,Fiducial,Fiducial,Fiducial:Fiducial_1mm_Mask3mm,Fiducial_1mm_Mask3mm,NO,YES,Fiducial
+J1,YES,YES,M20-9980345,M20-9980345,Connector_PinHeader_2.54mm:PinHeader_2x03_P2.54mm_Vertical,PinHeader_2x03_P2.54mm_Vertical,NO,NO,Matched
+J2,YES,YES,M20-9980245,M20-9980245,Arduino UNO:CONN_M20-9980245_HRW,CONN_M20-9980245_HRW,NO,NO,Matched
+J3,NO,YES,,M20-9980345,,PinHeader_2x03_P2.54mm_Vertical,NO,NO,PCB-only: real electronic item requires confirmation
+J4,NO,YES,,PPTC101LFBN-RC,,PinSocket_1x10_P2.54mm_Vertical,NO,NO,PCB-only: real electronic item requires confirmation
+J5,NO,YES,,PPTC081LFBN-RC,,PinSocket_1x08_P2.54mm_Vertical,NO,NO,PCB-only: real electronic item requires confirmation
+J6,NO,YES,,PPTC061LFBN-RC,,PinSocket_1x06_P2.54mm_Vertical,NO,NO,PCB-only: real electronic item requires confirmation
+J7,NO,YES,,PPTC081LFBN-RC,,PinSocket_1x08_P2.54mm_Vertical,NO,NO,PCB-only: real electronic item requires confirmation
+J8,YES,YES,USB_C_Receptacle_USB2.0_16P,USB_C_Receptacle_USB2.0_16P,Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal,USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal,NO,NO,Matched
+J9,NO,YES,,PJ-102AH,,BarrelJack_Kycon_KLDX-0202-xC_Horizontal,NO,NO,PCB-only: real electronic item requires confirmation
+JP1,NO,YES,,,,,NO,NO,PCB-only: real electronic item requires confirmation
+JP2,YES,YES,SolderJumper_2_Open,,Jumper:SolderJumper-2_P1.3mm_Open_Pad1.0x1.5mm,,NO,NO,Matched
+Q1,NO,YES,,FDN340P,,SC-59,NO,NO,PCB-only: real electronic item requires confirmation
+R1,YES,YES,1M,1M,Resistor_SMD:R_0603_1608Metric,R_0603_1608Metric,YES,NO,Matched
+R2,NO,YES,,1M,,R_0603_1608Metric,NO,NO,PCB-only: real electronic item requires confirmation
+R3,YES,YES,5k1,5k1,Resistor_SMD:R_0603_1608Metric,R_0603_1608Metric,NO,NO,Matched
+R4,YES,YES,5k1,5k1,Resistor_SMD:R_0603_1608Metric,R_0603_1608Metric,NO,NO,Matched
+RN1,YES,YES,10k,10k,Resistor_SMD:R_Array_Convex_4x0603,R_Array_Convex_4x0603,NO,NO,Matched
+RN2,YES,YES,1k,1k,Resistor_SMD:R_Array_Convex_4x0603,R_Array_Convex_4x0603,NO,NO,Matched
+RN3,YES,YES,22R,22R,Resistor_SMD:R_Array_Convex_4x0603,R_Array_Convex_4x0603,NO,NO,Matched
+RN4,NO,YES,,1k,,R_Array_Convex_4x0603,NO,NO,PCB-only: real electronic item requires confirmation
+S1,NO,YES,,TS06-667-30-BK-100-G-SMT-TR,,SW_TS06-667-30-BK-100-G-SMT-TR,NO,NO,PCB-only: real electronic item requires confirmation
+U1,NO,YES,,NCP1117-5.0_SOT223,,SOT-223-3_TabPin2,NO,NO,PCB-only: real electronic item requires confirmation
+U2,NO,YES,,LP2985-3.3,,SOT-23-5,NO,NO,PCB-only: real electronic item requires confirmation
+U3,YES,YES,ATMEGA16U2-MU,ATMEGA16U2-MU,Package_DFN_QFN:VQFN-32-1EP_5x5mm_P0.5mm_EP3.1x3.1mm,VQFN-32-1EP_5x5mm_P0.5mm_EP3.1x3.1mm,NO,NO,Matched
+U4,NO,YES,,ATMEGA328P-PU,,DIP-28_W7.62mm_Socket,NO,NO,PCB-only: real electronic item requires confirmation
+U5,NO,YES,,LMV358IDGKR,,MSOP-8_3x3mm_P0.65mm,NO,NO,PCB-only: real electronic item requires confirmation
+Y1,NO,YES,,CSTNE16M0V530000R0,,Resonator_SMD_Murata_CSTxExxV-3Pin_3.0x1.1mm,NO,NO,PCB-only: real electronic item requires confirmation
+Y2,YES,YES,LFXTAL003240BULK,LFXTAL003240BULK,Crystal:Crystal_HC49-4H_Vertical,Crystal_HC49-4H_Vertical,NO,NO,Matched
+Z1,YES,YES,5pF@1MHz,5pF@1MHz,Resistor_SMD:R_0603_1608Metric,R_0603_1608Metric,NO,NO,Matched
+Z2,YES,YES,5pF@1MHz,5pF@1MHz,Resistor_SMD:R_0603_1608Metric,R_0603_1608Metric,NO,NO,Matched
